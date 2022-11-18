@@ -12,7 +12,9 @@ Click **Open CSV** to load the .csv files.
 
 ##### Managing materials and families
 Click **Manage Item**, either on the tool bar or above the list of materials, to add or delete materials.
+
 Select criterion (text/string columns) in the dropdown menu to catagorize the materials into families, then click **Refresh List** to refresh the **List of Materials**.
+
 You can select/deselect materials and families to plot in the property chart in the **List of Materials**. 
 
 
@@ -22,8 +24,12 @@ In **Axis select** tab, type in the terms of the axis, for example, Modulus/Dens
 
 ##### Draw bubbles and lines
 Click **Generate** or **Clear**to the right of Material bubble or Family bubble to generate or clear the bubbles. You can also click **Material Bubble** and **Family Bubble** in the tool bar to generate the perspective bubbles.
+
 Add/delete selection lines by clicking **Add Selection**/**Delete Selection** on top of the selection line list.
-Click **Generate** underneath the selection line list, or **Selection Lines** in the tool bar to plot the selection lines. Only the selected selection lines will be generated. Click **Clear **underneath the selection line list to clear the lines on the plot. This would not delete the added lines on the list.
+
+Click **Generate** underneath the selection line list, or **Selection Lines** in the tool bar to plot the selection lines. Only the selected selection lines will be generated. 
+
+Click **Clear** underneath the selection line list to clear the lines on the plot. This would not delete the added lines on the list.
 
 #### Detailing of the property chart
 
