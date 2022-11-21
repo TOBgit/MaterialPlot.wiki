@@ -1,10 +1,15 @@
-Welcome to the BEANS: Property Chart Plotter wiki!
-***
+Welcome to the BEANS: Property Chart Plotter wiki! 
 
 Here you will find information on the fundamental theory of this tool and a quick guide to its functions. 
+***
+
+
 ## 1. Fundamental of property charts
 Initially developed by [Mike Ashby](https://en.wikipedia.org/wiki/Michael_F._Ashby), property charts have been prevalently used in engineering, in particular, materials selection for engineering applications.
-A quick introduction to property charts could be found [here](https://www.grantadesign.com/education/students/charts/). A comprehensive book about how to construct and use property charts could be found [here](https://www.elsevier.com/books/materials-selection-in-mechanical-design/ashby/978-0-08-100599-6).
+
+A quick introduction to property charts could be found [here](https://www.grantadesign.com/education/students/charts/). 
+
+A comprehensive book about how to construct and use property charts could be found [here](https://www.elsevier.com/books/materials-selection-in-mechanical-design/ashby/978-0-08-100599-6).
 
 Recent publications with materials property charts:
 * Wegst, U., Bai, H., Saiz, E. et al. Bioinspired structural materials. Nature Mater 14, 23–36 (2015). https://doi.org/10.1038/nmat4089
