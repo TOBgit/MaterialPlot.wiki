@@ -6,7 +6,13 @@ Here you will find information on the fundamental theory of this tool and a quic
 ### A quick start guide
 #### Preparing, loading and organizing data
 ##### Loading .csv
-Please refer to the **test.csv** files for the formating of raw data. Please make sure the Name of each material is unique; properties of repleating names will be averaged and could cause issue.
+Please refer to the **test.csv** files for the formating of raw data. 
+
+1)Please make sure the Name of each material is unique; 
+
+2)Properties of repleating names will be averaged and could cause issue.
+
+3)Materials with missing properties, i.e. some columns without value, will be omitted in the list, and will not be plotted.
 
 Click **Open CSV** to load the .csv files.
 
@@ -23,7 +29,7 @@ You can select/deselect materials and families to plot in the property chart in 
 In **Axis select** tab, type in the terms of the axis, for example, Modulus/Density. The accepted operators are: +, -, *, /, ^. Click **Refresh Plot** to change the axis. Current version does not work for when one of the involved properties has no mean and sd values.
 
 ##### Draw bubbles and lines
-Click **Generate** or **Clear**to the right of Material bubble or Family bubble to generate or clear the bubbles. You can also click **Material Bubble** and **Family Bubble** in the tool bar to generate the perspective bubbles.
+Click **Generate** or **Clear** to the right of Material bubble or Family bubble to generate or clear the bubbles. You can also click **Material Bubble** and **Family Bubble** in the tool bar to generate the perspective bubbles.
 
 Add/delete selection lines by clicking **Add Selection**/**Delete Selection** on top of the selection line list.
 
