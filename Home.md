@@ -16,7 +16,7 @@ Please refer to the **test.csv** files for the formatting of raw data.
 * **"Name"** is a **mandatory** column. **"Type"** is the default column to categorize the imported materials into families when the dataset is first loaded, so it is recommended. 
 * All string/text columns can be used to categorize materials. Numeric columns with "_mean" and "_sd" will define the family bubbles' size. 
 * Numberical columns without "_mean" and "_sd" can be used to calculate complex axis values, e.g. Modulus(mean with sd)/Density(mean without sd), but could not be plotted alone. 
-* **"Color_R"**, **"Color_G"**, and **"Color_B"** are mandatory columns to define the color of the materials bubbles. A recommended approach to establish [color scheme](https://coolors.co/) is first create a color palette representing a particular family, then generate the shades to color each materials of subset of materials.
+* **"Color_R"**, **"Color_G"**, and **"Color_B"** are **mandatory** columns to define the color of the materials bubbles. A recommended approach to establish [color scheme](https://coolors.co/) is first to create a color palette representing a particular family, then generate the shades to color each materials or subset of materials.
 
 A few notes of know limitation:
 
