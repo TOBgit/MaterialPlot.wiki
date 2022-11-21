@@ -2,10 +2,15 @@ Welcome to the BEANS: Property Chart Plotter wiki!
 ***
 
 Here you will find information on the fundamental theory of this tool and a quick guide to its functions. 
-# 1. Fundamental of property charts
-# 2. A quick start guide
-## (1) Preparing, loading and organizing data
-### -Loading .csv
+## 1. Fundamental of property charts
+Initially developed by [Mike Ashby](https://en.wikipedia.org/wiki/Michael_F._Ashby), property charts have been prevalently used in engineering, in particular, materials selection for engineering applications.
+A quick introduction to property charts could be found [here](https://www.grantadesign.com/education/students/charts/). A comprehensive book about how to construct and use property charts could be found [here](https://www.elsevier.com/books/materials-selection-in-mechanical-design/ashby/978-0-08-100599-6).
+
+Recent publications with materials property charts:
+* Wegst, U., Bai, H., Saiz, E. et al. Bioinspired structural materials. Nature Mater 14, 23–36 (2015). https://doi.org/10.1038/nmat4089
+
+## 2. A quick start guide
+### Loading .csv
 Please refer to the **test.csv** files for the formatting of raw data. 
 
 * **"Name"** is a **mandatory** column. **"Type"** is the default column to categorize the imported materials into families when the dataset is first loaded, so it is recommended. 
@@ -21,7 +26,7 @@ A few notes of know limitation:
 
 Click **Open CSV** to load the .csv files.
 
-### -Managing materials and families
+### Managing materials and families
 Click **Manage Item**, either on the toolbar or above the list of materials, to add or delete materials.
 
 Select criterion (text/string columns) in the dropdown menu to categorize the materials into families, then click **Refresh List** to refresh the **List of Materials**.
@@ -29,7 +34,7 @@ Select criterion (text/string columns) in the dropdown menu to categorize the ma
 You can select/deselect materials and families to plot in the property chart in the **List of Materials**. 
 
 
-### -Generate materials bubble, family bubble, and selection line
+### Generate materials bubble, family bubble, and selection line
 Define Axes
 * In **Axis select** tab, type in the terms of the axis, for example, Modulus/Density. 
 * The accepted operators are: +, -, *, /, ^. Click **Refresh Plot** to change the axis. 
@@ -42,7 +47,7 @@ Draw bubbles and lines
 * Click **Generate** underneath the selection line list, or **Selection Lines** in the toolbar to plot the selection lines. Only the selected selection lines will be generated. 
 * Click **Clear** underneath the selection line list to clear the lines on the plot. This would not delete the added lines on the list.
 
-### - Detailing of the property chart
+### Detailing of the property chart
 
 Changing X and Y range
 * You can input the range of X and Y on the Plot Property tab, then press Refresh.
@@ -52,5 +57,5 @@ Changing X and Y range
 Bring a material bubble to the front
 * You can do that by **control** + **left click** on the bubble.
 
-### - Export
+### Export
 Click **Capture** to export the chart you plotted.
