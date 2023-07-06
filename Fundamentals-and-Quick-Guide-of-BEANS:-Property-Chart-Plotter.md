@@ -16,7 +16,7 @@ Recent publications with materials property charts:
 
 ## 2. A quick start guide
 ### Install libraries
-Please run Tools/setup_dependency.bat to install all required libraries.
+Please run /Tools/setup_dependency.bat to install all required libraries.
 ### Loading .csv
 Please refer to the **test.csv** files for the formatting of raw data. 
 
