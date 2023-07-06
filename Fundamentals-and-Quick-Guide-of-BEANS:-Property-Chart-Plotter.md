@@ -42,6 +42,10 @@ You can select/deselect materials and families to plot in the property chart in 
 
 
 ### Generate materials bubble, family bubble, and selection line
+Select items and families to be plotted
+* The eye-like icon in the tree list enables the items or families will be plotted.
+* Enable and disable items or families with multiple items are both possible.
+
 Define Axes
 * In **Axis select** tab, type in the terms of the axis, for example, Modulus/Density. 
 * The accepted operators are: +, -, *, /, ^. Click **Refresh Plot** to change the axis. 
