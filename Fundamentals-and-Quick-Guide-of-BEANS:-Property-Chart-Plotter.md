@@ -15,6 +15,8 @@ Recent publications with materials property charts:
 * Wegst, U., Bai, H., Saiz, E. et al. Bioinspired structural materials. Nature Mater 14, 23–36 (2015). https://doi.org/10.1038/nmat4089
 
 ## 2. A quick start guide
+### Install libraries
+Please run Tools/setup_dependency.bat to install all required libraries.
 ### Loading .csv
 Please refer to the **test.csv** files for the formatting of raw data. 
 
