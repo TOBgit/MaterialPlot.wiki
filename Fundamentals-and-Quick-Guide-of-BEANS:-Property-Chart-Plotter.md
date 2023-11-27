@@ -61,7 +61,7 @@ Draw bubbles and lines
 ### Detailing of the property chart
 
 Changing X and Y range
-* You can input the range of X and Y on the Plot Property tab, then press Refresh.
+* You can input the range of X and Y on the Plot Property tab, then press Refresh. Please note that the Refresh ONLY works when both the ranges of X and Y are filled. 
 * You can also use **shift** + **scroll wheel** of the mouse or **alt** + **scroll wheel** of the mouse to independently zoom in and out on X and Y axes.
 * You can find the **Fit View** button in the **View** menu to configure the view to a proper range for all the data.
 
